@@ -8,6 +8,13 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from ..schema import BatteryStats, CpuStats, FrameStats, MemStats
 
+try:
+    from mpi_netdev_rs import parse_proc_net_dev
+except ModuleNotFoundError as error:
+    if error.name != "mpi_netdev_rs":
+        raise
+    from .netdev import parse_proc_net_dev
+
 
 _GFX_TOTAL_FRAMES = re.compile(r"Total frames rendered:\s*(\d+)")
 _GFX_JANKY = re.compile(r"Janky frames:\s*(\d+)\s*\(([\d.]+)%\)")
@@ -822,39 +829,6 @@ def cpu_ticks_percent(previous: Tuple[int, ...], current: Tuple[int, ...]) -> Op
     if total <= 0 or any(delta < 0 for delta in deltas):
         return None
     return (total - deltas[3] - deltas[4]) / total * 100.0
-
-
-def parse_proc_net_dev(text: str) -> Tuple[Optional[int], Optional[int]]:
-    """Return aggregate non-loopback RX/TX byte counters from ``/proc/net/dev``.
-
-    The kernel format carries eight RX fields followed by eight TX fields.  A
-    malformed interface line is ignored instead of making a partially readable
-    device look like it has zero traffic; ``(None, None)`` means no usable
-    interface was present.
-    """
-    rx_total = 0
-    tx_total = 0
-    found = False
-    for line in text.splitlines():
-        if ":" not in line:
-            continue
-        iface, fields_text = line.split(":", 1)
-        if iface.strip() == "lo":
-            continue
-        fields = fields_text.split()
-        if len(fields) < 9:
-            continue
-        try:
-            rx = int(fields[0])
-            tx = int(fields[8])
-        except ValueError:
-            continue
-        if rx < 0 or tx < 0:
-            continue
-        rx_total += rx
-        tx_total += tx
-        found = True
-    return (rx_total, tx_total) if found else (None, None)
 
 
 def parse_proc_stat_jiffies(text: str) -> Optional[int]:

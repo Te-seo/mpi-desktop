@@ -1,0 +1,25 @@
+{"fn":"parse_proc_net_dev","args":[""]}
+{"fn":"parse_proc_net_dev","args":["Inter-|   Receive                                                |  Transmit\n face |bytes packets errs drop fifo frame compressed multicast|bytes packets errs drop fifo colls carrier compressed\n"]}
+{"fn":"parse_proc_net_dev","args":["Inter-|   Receive                                                |  Transmit\n face |bytes packets errs drop fifo frame compressed multicast|bytes packets errs drop fifo colls carrier compressed\n    lo: 9876 14 0 0 0 0 0 0 9876 14 0 0 0 0 0 0\n sim0: 4096 64 1 0 0 0 0 3 512 8 0 0 0 0 0 0\n sim1: 1024 16 0 0 0 0 0 1 256 4 0 0 0 0 0 0\n"]}
+{"fn":"parse_proc_net_dev","args":[" sim0: 17 1 2 3 4 5 6 7 31"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 17 1 2 3 4 5 6 7"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 41 x y z ! * - ? 82 ignored 999"]}
+{"fn":"parse_proc_net_dev","args":[" sim0: 0 0 0 0 0 0 0 0 0"]}
+{"fn":"parse_proc_net_dev","args":[" \tlo\t : 42 0 0 0 0 0 0 0 31"]}
+{"fn":"parse_proc_net_dev","args":["LO: 5 0 0 0 0 0 0 0 7\nlo0: 11 0 0 0 0 0 0 0 13"]}
+{"fn":"parse_proc_net_dev","args":["sim0: -1 0 0 0 0 0 0 0 7"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 9 0 0 0 0 0 0 0 -2"]}
+{"fn":"parse_proc_net_dev","args":["sim0: +15 0 0 0 0 0 0 0 +09\nsim1: -0 0 0 0 0 0 0 0 +0"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 7_654_321 0 0 0 0 0 0 0 +3_0"]}
+{"fn":"parse_proc_net_dev","args":["sim0: \u0667\u0668\u0669 0 0 0 0 0 0 0 \uff18_\uff19"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 8__4 0 0 0 0 0 0 0 9\nsim1: 8 0 0 0 0 0 0 0 _9"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 1.25 0 0 0 0 0 0 0 3"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 1 0 0 0 0 0 0 0 bad"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 0xff 0 0 0 0 0 0 0 3\nsim1: 4 0 0 0 0 0 0 0 1e3"]}
+{"fn":"parse_proc_net_dev","args":["sim0:\t8 0 0 0 0 0 0 0 9\r\nsim1:\t2\t0\t0\t0\t0\t0\t0\t0\t5\r\n"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 6\u00a00\u20030\u30000\u001f0\t0 0 0 8\u2028sim1: 11 0 0 0 0 0 0 0 13\u0085sim2: 2 0 0 0 0 0 0 0 4"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 18446744073709551615 0 0 0 0 0 0 0 18446744073709551615\nsim1: 18446744073709551615 0 0 0 0 0 0 0 18446744073709551615"]}
+{"fn":"parse_proc_net_dev","args":["sim0: 18446744073709551616 0 0 0 0 0 0 0 340282366920938463463374607431768211457"]}
+{"fn":"parse_proc_net_dev","args":["diagnostic :: ignored counters\nsim0: 0 0 0 0 0 0 0 0 21\nsim1: bad 0 0 0 0 0 0 0 1000\nsim2: 1000 0 0 0 0 0 0 0 bad\nsim3: 34 0 0 0 0 0 0 0 0\nunrelated trailer\n"]}
+{"fn":"parse_proc_net_dev","args":[": 2 0 0 0 0 0 0 0 3\nsim0:1: 11 0 0 0 0 0 0 0 19"]}
+{"fn":"parse_proc_net_dev","args":["sim0: \u00b2 0 0 0 0 0 0 0 7"]}

@@ -1,0 +1,31 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../mpi/android",
+  "unit": "netdev.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "mpi-netdev-rs",
+  "exports": [
+    {
+      "name": "parse_proc_net_dev",
+      "file": "netdev.py",
+      "line": 6,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

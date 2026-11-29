@@ -59,6 +59,9 @@ a = Analysis(
     hooksconfig={},
     runtime_hooks=[],
     excludes=[
+        # Source-checkout Rust pilot. The frozen engine uses the Python parser
+        # until the native module is part of the release provenance inventory.
+        'mpi_netdev_rs',
         # Keep the bundle small: tests + matplotlib backends we don't need.
         'matplotlib.tests',
         'pandas.tests',

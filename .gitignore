@@ -98,6 +98,8 @@ recordings/
 *.[xX][lL][sS]*
 *.pptx
 *.jsonl
+!/rust/netdev-inputs.jsonl
+!/rust/mpi-netdev-rs/cases.jsonl
 *.ndjson
 *.sqlite
 *.sqlite3

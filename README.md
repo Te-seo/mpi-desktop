@@ -7,8 +7,9 @@ Desktop client and Python engine for Android/iOS performance measurement and ana
   `MetricsSnapshot` time-series, viewed live in the dashboard.
 - **Replay** of a previously saved capture from an MPI raw `.csv` export.
 
-The app uses a single Python backend (`mpi/`) and an Electron + React
-frontend (`frontend/`). The backend speaks newline-delimited JSON over
+The app uses a Python backend (`mpi/`) and an Electron + React
+frontend (`frontend/`). In source builds, Android capture can use the
+[Rust network-counter parser](rust/mpi-netdev-rs/README.md). The backend speaks newline-delimited JSON over
 stdin/stdout (`mpi.api`), so the same engine can serve the desktop app,
 scripts, and CI.
 

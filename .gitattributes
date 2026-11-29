@@ -1,3 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 .githooks/* text eol=lf
+/mpi/android/netdev.py text eol=lf
+/rust/**/*.jsonl text eol=lf

@@ -62,6 +62,7 @@ from .analysis import (
     session_dedup_key,
 )
 from .android.backend import AndroidBackend, cache_app_icon, cache_app_label
+from .android import parsers as android_parsers
 from .android.chart_memory import parse_replay_memory
 from .backend import AppBackgroundedError, AppExitedError
 from .ios.backend import IOSBackend
@@ -330,7 +331,7 @@ def _emit(payload: Dict[str, Any]) -> None:
 
 
 def _handle_ping(_: Dict[str, Any]) -> Dict[str, Any]:
-    return {"pong": True}
+    return {"pong": True, "android_network_parser": android_parsers.parse_proc_net_dev.__module__}
 
 
 def _looks_like_live_csv(path: str) -> bool:

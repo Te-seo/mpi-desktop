@@ -1,17 +1,25 @@
 # PyInstaller spec for the mpi JSON-IPC backend.
 #
-# Build with: `pyinstaller data-engine.spec`
+# Windows build: python scripts/build-windows-engine.py build --python <release-venv-python> --out-dir <new-directory>
 # Output:     `dist/data-engine.exe`  (single-file Windows binary)
 #
 # The Electron frontend (frontend/) bundles this exe via electron-builder's
 # `extraResources` so the desktop app does not require Python at runtime.
 
+import os
+from pathlib import Path
+
 block_cipher = None
+rust_package = os.environ.get('MPI_ENGINE_RUST_PACKAGE')
+if os.name == 'nt' and not rust_package:
+    raise SystemExit('Build the Windows engine using scripts/build-windows-engine.py and the release virtualenv.')
+if rust_package and not (Path(rust_package) / 'mpi_netdev_rs' / '_native.pyd').is_file():
+    raise SystemExit('The Windows Rust extension is missing from the engine build directory.')
 
 
 a = Analysis(
     ['scripts/data_engine_entry.py'],
-    pathex=['.'],
+    pathex=([rust_package] if rust_package else []) + ['.'],
     binaries=[],
     datas=[
         ('mpi/play-memory-rules.json', 'mpi'),
@@ -24,7 +32,7 @@ a = Analysis(
         # pymobiledevice3 interpreter, launched by file path, so ship its source.
         ('mpi/ios/pmd3_icons.py', 'mpi/ios'),
     ],
-    hiddenimports=[
+    hiddenimports=(['mpi_netdev_rs._native'] if rust_package else []) + [
         # mpi dispatch graph: api.py imports the rest dynamically via
         # the package, so make every module explicit for PyInstaller.
         'mpi',
@@ -58,10 +66,7 @@ a = Analysis(
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
-    excludes=[
-        # Source-checkout Rust pilot. The frozen engine uses the Python parser
-        # until the native module is part of the release provenance inventory.
-        'mpi_netdev_rs',
+    excludes=([] if rust_package else ['mpi_netdev_rs']) + [
         # Keep the bundle small: tests + matplotlib backends we don't need.
         'matplotlib.tests',
         'pandas.tests',

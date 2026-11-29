@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import math
 import re
+import sys
 from bisect import bisect_left
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Tuple
@@ -11,7 +12,7 @@ from ..schema import BatteryStats, CpuStats, FrameStats, MemStats
 try:
     from mpi_netdev_rs import parse_proc_net_dev
 except ModuleNotFoundError as error:
-    if error.name != "mpi_netdev_rs":
+    if error.name != "mpi_netdev_rs" or (sys.platform == "win32" and getattr(sys, "frozen", False)):
         raise
     from .netdev import parse_proc_net_dev
 

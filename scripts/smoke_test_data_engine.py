@@ -80,7 +80,11 @@ def main() -> int:
     if not pong or not pong.get("ok") or not pong.get("result", {}).get("pong"):
         print(f"[fail] ping: {responses}")
         return 1
-    print("[pass] ping")
+    parser = pong["result"].get("android_network_parser")
+    if parser != "mpi_netdev_rs._native":
+        print(f"[fail] frozen Android network parser: {parser!r}")
+        return 1
+    print(f"[pass] ping, Android network parser: {parser}")
 
     # Test 2: list_devices — should succeed even with no devices attached.
     responses = _run(

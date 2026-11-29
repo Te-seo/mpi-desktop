@@ -2,4 +2,5 @@
 * text=auto
 .githooks/* text eol=lf
 /mpi/android/netdev.py text eol=lf
+/licenses/mpi-netdev-rs-NOTICES.txt text eol=lf
 /rust/**/*.jsonl text eol=lf

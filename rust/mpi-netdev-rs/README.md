@@ -21,9 +21,9 @@ python -c "from mpi.android.parsers import parse_proc_net_dev as f; print(f.__mo
 The second command should print `mpi_netdev_rs._native`. Start the usual
 `npm run electron:dev` from `frontend/` in the same environment. To restore
 the reference parser, run `python -m pip uninstall mpi-netdev-rs` and restart
-the app. The current frozen Windows engine uses the Python parser. Bundling
-the extension requires adding its binary and dependencies to the release
-inventory and verifying the resulting installer.
+the app. The Windows release builder compiles and bundles the Rust parser
+from the locked sources. Its receipt records the native module, toolchain,
+source and license hashes. See the [engine build proof](../../docs/windows-engine-build-proof.md).
 
 ## Replay the original behavior
 

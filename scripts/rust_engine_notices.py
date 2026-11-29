@@ -12,7 +12,7 @@ from pathlib import Path, PurePosixPath
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CRATE = ROOT / "rust" / "mpi-netdev-rs"
+CRATES = tuple(ROOT / "rust" / name for name in ("mpi-netdev-rs", "mpi-axml-rs"))
 NOTICES = ROOT / "licenses" / "mpi-netdev-rs-NOTICES.txt"
 REGISTRY = "registry+https://github.com/rust-lang/crates.io-index"
 
@@ -41,19 +41,17 @@ def text_ref(texts, body):
     return f"[Text {number}]"
 
 
-def crate_notices(lock, cache, texts):
+def crate_notices(packages, cache, texts):
     sections = []
-    for package in lock["package"]:
+    for package in packages:
         name, version = package["name"], package["version"]
-        if name == "mpi-netdev-rs" and "source" not in package:
-            continue
         if package.get("source") != REGISTRY:
             raise ValueError(f"Unsupported crate source: {name}")
         crate = f"{name}-{version}"
         filename = f"{crate}.crate"
         archives = sorted(cache.glob(f"index.crates.io-*/{filename}"))
         if not archives:
-            raise ValueError(f"Missing {filename}; run cargo fetch --locked in {CRATE}")
+            raise ValueError(f"Missing {filename}; run cargo fetch --locked for the engine crates")
         with archives[0].open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != package["checksum"]:
                 raise ValueError(f"Cargo.lock checksum mismatch: {filename}")
@@ -101,19 +99,32 @@ class StandardLibraryReport(HTMLParser):
 
 
 def render():
-    channel = tomllib.loads((CRATE / "rust-toolchain.toml").read_text(encoding="utf-8"))["toolchain"]["channel"]
-    rustc = subprocess.check_output(["rustc", "-vV"], cwd=CRATE, text=True).splitlines()
+    channels = {tomllib.loads((crate / "rust-toolchain.toml").read_text(encoding="utf-8"))["toolchain"]["channel"]
+                for crate in CRATES}
+    if len(channels) != 1:
+        raise ValueError("Engine crates must share the pinned Windows Rust toolchain")
+    channel = channels.pop()
+    rustc = subprocess.check_output(["rustc", "-vV"], cwd=CRATES[0], text=True).splitlines()
     if f"release: {channel}" not in rustc or "host: x86_64-pc-windows-msvc" not in rustc:
         raise ValueError("Generate with the crate's pinned Windows x64 toolchain")
-    sysroot = Path(subprocess.check_output(["rustc", "--print", "sysroot"], cwd=CRATE, text=True).strip())
+    sysroot = Path(subprocess.check_output(["rustc", "--print", "sysroot"], cwd=CRATES[0], text=True).strip())
     cache = Path(os.environ.get("CARGO_HOME", Path.home() / ".cargo")) / "registry" / "cache"
-    lock = tomllib.loads((CRATE / "Cargo.lock").read_text(encoding="utf-8"))
+    packages = {}
+    for crate in CRATES:
+        lock = tomllib.loads((crate / "Cargo.lock").read_text(encoding="utf-8"))
+        for package in lock["package"]:
+            if package["name"] == crate.name and "source" not in package:
+                continue
+            key = (package["name"], package["version"])
+            previous = packages.setdefault(key, package)
+            if (package.get("source"), package.get("checksum")) != (previous.get("source"), previous.get("checksum")):
+                raise ValueError(f"Inconsistent locked dependency identity: {key}")
     texts = {}
     sections = [
         "MPI Windows measurement engine — Rust third-party notices",
-        "Cargo dependencies, including build tools and conditional targets, from mpi-netdev-rs/Cargo.lock",
+        "Cargo dependencies, including build tools and conditional targets, from mpi-netdev-rs/Cargo.lock and mpi-axml-rs/Cargo.lock",
     ]
-    sections.extend(crate_notices(lock, cache, texts))
+    sections.extend(crate_notices([packages[k] for k in sorted(packages)], cache, texts))
     sections += ["", f"Rust {channel} standard library (std, core and alloc)",
                  "This section includes the publisher's distribution-wide standard library attributions."]
     for filename, digest in RUST_DOCUMENTS.items():

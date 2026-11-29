@@ -1,0 +1,450 @@
+{"fn": "parse_application_label", "args": [{"$bytes": [53, 110, 34, 143]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [114, 4, 103, 228, 182]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [150, 144]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [27, 115]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [4, 177, 157]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [228, 254, 7, 181]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [147, 5, 10, 139]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [148, 55]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [219, 241]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [235, 79]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [244, 145]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [197, 90, 5, 151, 91]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [161, 50, 0]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": []}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [220, 137]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [32, 173]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [49]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [124, 137, 182, 52, 124]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [221, 36, 136]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [236, 96]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [113, 132]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [246, 167, 96, 171]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [122, 93, 105, 237]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [232, 79, 116]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [140, 55, 143, 248, 76]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [95]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [15]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [220, 61]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [154, 49]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [117, 123, 196]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [23, 211, 210, 121, 14]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [211, 171, 55]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [189]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [29, 197, 74, 14, 195]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [35]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [209, 252, 103, 14, 172]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [12, 42, 26, 115, 142]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [232, 178, 206, 41, 188]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [12, 54]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [102, 189, 1, 171, 129]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [243, 129, 164, 36]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [135, 37, 113, 21]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [252, 131, 172, 245, 131]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [203, 209]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [166, 176, 13, 166]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [251, 134, 167, 54]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [189, 113, 172, 65, 6]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [175, 121, 115, 84]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [2, 245, 94]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [125, 75]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [84, 69, 140, 104]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [147, 96, 150, 120]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [131, 205, 9]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [232]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [30, 179, 248, 251, 209]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [215, 182]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [34, 173, 50, 204, 48]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [184, 78]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [176, 163, 39]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [87, 27]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [162, 109]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [100, 148, 84, 12, 80]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [233, 90, 40, 57, 81]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [102, 22, 165]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [9]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [33, 62, 79, 173]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [204]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [161, 31, 119, 209]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [77, 135]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [190, 148, 63, 107, 167]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [57]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [244, 151]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [102, 67, 38, 167, 79]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [137]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [177, 41, 182, 14]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [88, 171]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [4, 155]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [30, 236]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [246, 180]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [210, 116, 125, 232, 220]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [2, 174, 123]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [18]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [171, 177]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [77, 162, 56, 136]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [149, 60, 82, 39, 191]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [177, 187, 88]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [232, 229, 241, 44, 3]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [119, 219, 151, 140]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [145, 102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [126, 83]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [181, 160, 119, 31]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [134]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [135, 248, 123]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [2, 213, 250]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [197, 104, 230]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [45]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [172, 182]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [146]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [97]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [88]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [111, 143, 215, 52, 199]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [173, 216, 229]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [226]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [185, 248, 66, 134]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [246, 46, 222, 199, 102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [170, 220, 1, 231]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [170, 115, 237, 159]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [212, 130, 41, 87]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [162, 89, 252, 224]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [17, 206, 169, 152]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [107, 107, 113, 240, 28]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [6, 148, 158, 137, 143]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [76, 120, 28, 24, 207]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [32, 152]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [247, 133]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [244, 235, 141, 171]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [210, 51, 75, 233, 74]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [183]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [100, 145, 114, 68]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [31, 121, 234, 142, 95]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [65, 240, 30]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [145, 125, 3]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [200]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [196, 138]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [255, 98, 182, 65]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [87, 6, 127, 106, 113]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [124, 192, 60, 63]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [28, 177, 244, 249, 216]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [8, 120]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [240, 2, 79, 102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [221, 22, 220]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [15, 42]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [199, 97, 44, 148, 86]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [138, 228, 122]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [163, 175, 102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [118, 70, 13, 201]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [228, 216, 160]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [233, 102]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [154, 232, 23]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [94, 106]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [233, 139]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [20, 112, 151, 187]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [104, 38]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [121, 33, 23]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [206, 29]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [127, 35]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [226, 185]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [56, 218, 253]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [198]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [141, 228, 63, 37, 38]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [79, 169, 37]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [66, 252, 105, 212]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [23, 255, 104, 212, 171]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [0, 61, 254, 150, 121]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [181, 185, 167]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [132, 131]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [199, 0, 72, 145]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [100, 209, 110, 161, 185]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [191, 8]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [151, 103, 188, 43]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [205, 162]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [158, 19, 177, 146]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [67]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [182, 166, 158]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [127]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [160]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [126, 96, 31, 73, 103]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [205, 247]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [7, 171, 40, 157]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [214, 108]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [170]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [182]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [12, 69, 9, 75]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [229, 41, 25]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [90, 99, 254, 164]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [73]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [201, 211, 183, 69]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [72, 125, 59]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [100, 227]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [42, 52, 66]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [230, 116]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [137, 134, 84, 228, 45]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [183, 139, 81]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [96]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [22, 194, 196]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [146, 142, 76, 172, 157]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [253, 6, 21, 25]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [52, 27, 6]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [111, 196]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [10]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [83, 243]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [76, 98, 122, 65]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [240, 38, 183, 184]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [39, 78, 212, 239]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [160, 103]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [27, 55, 248]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [94, 111, 92, 124, 245]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [254, 86, 143, 70]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [109, 65]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [0]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [0, 1, 255]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [104, 101, 108, 108, 111]}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [26, 242]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [87, 84, 8]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [5]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [176, 4, 2, 165, 17]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [157]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [181]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [124, 197, 85, 7]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [64, 65, 41, 151]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [154]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [92]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [39]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [166, 94, 172, 191]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [31, 255, 83, 118, 25]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [184]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [98, 183]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [142, 196, 34, 164]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [82, 63, 96, 251]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [163, 16, 169, 112, 232]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [73, 12, 131]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [66, 156]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [208, 82, 15, 161]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [127, 125]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [4, 180, 203, 98]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [121]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [200, 243, 246]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [116, 74, 45, 33]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [183, 168]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [131, 122, 129, 188, 72]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [154, 36, 45]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [123, 194, 131]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [48, 46, 196, 173, 77]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [128, 162, 59, 39]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [241, 176, 58]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [41, 195, 123, 20, 191]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [190, 80, 61, 62]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [236, 24, 110, 119]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [127, 33, 206, 127]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [111, 204, 254, 244, 30]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [53, 41, 60, 236]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [148]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [180]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [61, 53, 55, 133, 147]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [122, 112, 92]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [40, 141, 227, 94, 83]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [164, 182, 18, 197, 242]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [114, 240, 110, 69, 219]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [143, 64, 190]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [218]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [46, 7, 103, 132, 246]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [76, 252, 92, 154, 166]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [13, 32, 96]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [233]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [196]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [30, 176, 20, 22]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [163, 94, 101, 222]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [14, 67, 14, 232, 185]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [201, 246, 238]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [239]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [53]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [5]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [224]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [209, 117, 195, 5, 125]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [39, 93, 70, 249]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [245, 91, 197, 212]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [34, 16, 20]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [119, 32, 116, 35]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [208]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [249, 220, 30]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [5, 198, 19, 135, 52]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [28, 13, 26, 205]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [43, 36, 173, 69]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [87]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [98, 171, 175, 17]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [248, 148]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [158, 169, 140]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [84, 145, 169]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [140, 78, 243]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [169, 202, 231, 213, 217]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [192]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [128, 207, 84, 159, 29]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [126, 94, 239]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [137]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [147, 75, 26, 106]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [202, 192, 234]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [92]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [89, 86, 89]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [96]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [18, 80]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [166, 164, 64]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [191, 242, 87]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [154, 16]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [15, 216, 197]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [162, 71, 235]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [117, 190, 144, 86, 71]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [76, 52, 203, 23]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [107]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [247, 220]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [216, 47, 185]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [227]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [228, 136]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [68, 179, 144]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [187, 155, 234, 193, 107]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [182]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [168, 82, 83]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [141, 6]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [162, 34, 232, 226, 252]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [61, 35]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [144, 105]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [191, 198, 137, 188, 215]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [82, 39, 103]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [222, 113, 107, 95, 57]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [152, 117, 154, 178, 53]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [124]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [36, 140, 7]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [163, 88, 84]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [132, 136, 86]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [17, 43, 93, 10]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [204, 123, 219]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [88, 177, 75]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [139, 2]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [255]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [25, 13, 30]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [199, 72]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 182, 7]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [229, 60, 25, 214]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [209]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [232, 32, 205, 40]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [155]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [174, 196, 186]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [250, 213]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [124]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [231, 163]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [98, 102]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [250]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [29, 172]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [79, 212, 115, 28, 124]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [40, 160, 54, 125, 39]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [236, 250, 96, 41, 235]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [43, 91, 216, 108]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [83]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [7, 38, 111]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [47]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [212]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [71, 112, 242, 181]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [207]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [211, 131]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [135, 118, 203, 65]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [203]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [121]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [130, 19, 130, 230, 113]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [125, 161, 203]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [156, 107, 223, 241]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [182, 6, 86, 74]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [109, 116]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [178]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [209]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [122, 174, 69, 13, 129]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [120, 145, 51]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [126, 111, 125]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [197, 176, 159, 116]}, -2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [1]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [192, 62]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [10, 90, 49, 51]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [127, 204, 99, 196]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [139, 134, 12, 116, 168]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [241]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [197]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [10, 198, 134]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [67, 53, 245, 236]}, 42], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [218, 154, 1, 243, 198]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [216, 215]}, 1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [242, 180, 111, 11, 142]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [72]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [145]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [176, 32, 64, 25]}, 100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [234, 191]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [133]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [89]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [221, 160]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [45, 194, 228]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [170, 113]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [164]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [71, 191, 52, 1]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [25]}, -100], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [8, 102]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [131]}, 255], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [87, 35]}, 2], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [138]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [54, 188, 139, 91, 51]}, 2147483647], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [0]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [0, 1, 255]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [104, 101, 108, 108, 111]}, 7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, -7], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, -1], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, 2147483648], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, -2147483649], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, 9007199254740993], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, 9223372036854775807], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [238, 52, 134, 51, 148]}, -9223372036854775808], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [3, 0, 8, 0, 184, 0, 0, 0, 1, 0, 28, 0, 120, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 0, 0, 0, 53, 0, 0, 0, 67, 0, 0, 0, 42, 42, 104, 116, 116, 112, 58, 47, 47, 115, 99, 104, 101, 109, 97, 115, 46, 97, 110, 100, 114, 111, 105, 100, 46, 99, 111, 109, 47, 97, 112, 107, 47, 114, 101, 115, 47, 97, 110, 100, 114, 111, 105, 100, 0, 5, 5, 108, 97, 98, 101, 108, 0, 11, 11, 97, 112, 112, 108, 105, 99, 97, 116, 105, 111, 110, 0, 5, 5, 77, 121, 65, 112, 112, 0, 0, 2, 1, 16, 0, 56, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 2, 0, 0, 0, 20, 0, 20, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 3, 0, 0, 0, 8, 0, 0, 3, 3, 0, 0, 0]}], "ok": "MyApp"}
+{"fn": "parse_application_label", "args": [{"$bytes": [3, 0, 8, 0, 184, 0, 0, 0, 1, 0, 28, 0, 120, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 0, 0, 0, 53, 0, 0, 0, 67, 0, 0, 0, 42, 42, 104, 116, 116, 112, 58, 47, 47, 115, 99, 104, 101, 109, 97, 115, 46, 97, 110, 100, 114, 111, 105, 100, 46, 99, 111, 109, 47, 97, 112, 107, 47, 114, 101, 115, 47, 97, 110, 100, 114, 111, 105, 100, 0, 5, 5, 108, 97, 98, 101, 108, 0, 11, 11, 97, 112, 112, 108, 105, 99, 97, 116, 105, 111, 110, 0, 5, 5, 77, 121, 65, 112, 112, 0, 0, 2, 1, 16, 0, 56, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 2, 0, 0, 0, 20, 0, 20, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 8, 0, 0, 1, 0, 0, 1, 127]}], "ok": 2130771968}
+{"fn": "parse_application_label", "args": [{"$bytes": []}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [0, 0]}], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [110, 111, 116, 32, 97, 32, 114, 101, 97, 108, 32, 99, 104, 117, 110, 107]}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "네이버"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 148, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 48, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 11, 67, 111, 109, 112, 97, 99, 116, 32, 65, 112, 112, 0, 0, 0, 0, 2, 28, 1, 88, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 60, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 3, 0, 0, 0, 0]}, 2130771968], "ok": "Compact App"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 172, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 9, 75, 97, 107, 97, 111, 78, 97, 118, 105, 0, 0, 2, 28, 1, 116, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 88, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 56, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 1, 1, 0, 1, 127, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "KakaoNavi"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771973], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2113994752], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130837504], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 2130771968], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 6425739264], "ok": "네이버"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, {"$int": "-18446744071578779648"}], "ok": "네이버"}
+{"fn": "parse_application_label", "args": [null], "error": "TypeError: object of type 'NoneType' has no len()"}
+{"fn": "resolve_resource_string", "args": [null, 0], "ok": null}
+{"fn": "resolve_resource_string", "args": [null, 2130771968], "error": "TypeError: object of type 'NoneType' has no len()"}
+{"fn": "parse_application_label", "args": [{"$bytes": [3, 0, 8, 0, 184, 0, 0, 0, 1, 0, 28, 0, 120, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 0, 0, 0, 53, 0, 0, 0, 67, 0, 0, 0, 42, 42, 104, 116, 116, 112, 58, 47, 47, 115, 99, 104, 101, 109, 97, 115, 46, 97, 110, 100, 114, 111, 105, 100, 46, 99, 111, 109, 47, 97, 112, 107, 47, 114, 101, 115, 47, 97, 110, 100, 114, 111, 105, 100, 0, 5, 5, 108, 97, 98, 101, 108, 0, 11, 11, 97, 112, 112, 108, 105, 99, 97, 116, 105, 111, 110, 0, 5, 5, 77, 121, 65, 112, 112, 0, 0, 2, 1, 16, 0, 56, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 2, 0, 0, 0, 20, 0, 20, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 3, 0, 0, 0, 8, 0, 0, 3, 3, 0, 0, 0]}], "ok": "MyApp"}
+{"fn": "parse_application_label", "args": [{"$bytes": [3, 0, 8, 0, 184, 0, 0, 0, 1, 0, 28, 0, 120, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 0, 0, 0, 53, 0, 0, 0, 67, 0, 0, 0, 42, 42, 104, 116, 116, 112, 58, 47, 47, 115, 99, 104, 101, 109, 97, 115, 46, 97, 110, 100, 114, 111, 105, 100, 46, 99, 111, 109, 47, 97, 112, 107, 47, 114, 101, 115, 47, 97, 110, 100, 114, 111, 105, 100, 0, 5, 5, 108, 97, 98, 101, 108, 0, 11, 11, 97, 112, 112, 108, 105, 99, 97, 116, 105, 111, 110, 0, 5, 5, 77, 121, 65, 112, 112, 0, 0, 2, 1, 16, 0, 56, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 2, 0, 0, 0, 20, 0, 20, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 255, 8, 0, 0, 1, 0, 0, 1, 127]}], "ok": 2130771968}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 65, 112, 112, 78, 97, 109, 101, 0, 0, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "AppName"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 235, 132, 164, 236, 157, 180, 235, 178, 132, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "네이버"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 148, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 48, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 11, 67, 111, 109, 112, 97, 99, 116, 32, 65, 112, 112, 0, 0, 0, 0, 2, 28, 1, 88, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 60, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 3, 0, 0, 0, 0]}, 2130771968], "ok": "Compact App"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 172, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 9, 75, 97, 107, 97, 111, 78, 97, 118, 105, 0, 0, 2, 28, 1, 116, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 88, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 56, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 1, 1, 0, 1, 127, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "KakaoNavi"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 9, 71, 111, 111, 100, 32, 76, 111, 99, 107, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771968], "ok": "Good Lock"}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 65, 112, 112, 78, 97, 109, 101, 0, 0, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130771973], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 65, 112, 112, 78, 97, 109, 101, 0, 0, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2113994752], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [2, 0, 12, 0, 152, 1, 0, 0, 1, 0, 0, 0, 1, 0, 28, 0, 44, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 65, 112, 112, 78, 97, 109, 101, 0, 0, 0, 0, 2, 28, 1, 96, 1, 0, 0, 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 48, 0, 68, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 52, 0, 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 0, 0, 0, 0]}, 2130837504], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": []}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": []}, 2130771968], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [0, 0]}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [0, 0]}, 2130771968], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [110, 111, 116, 32, 97, 32, 114, 101, 97, 108, 32, 99, 104, 117, 110, 107]}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [110, 111, 116, 32, 97, 32, 114, 101, 97, 108, 32, 99, 104, 117, 110, 107]}, 2130771968], "ok": null}
+{"fn": "parse_application_label", "args": [{"$bytes": [3, 0, 8, 0, 255, 255, 255, 255]}], "ok": null}
+{"fn": "resolve_resource_string", "args": [{"$bytes": [3, 0, 8, 0, 255, 255, 255, 255]}, 2130771968], "ok": null}

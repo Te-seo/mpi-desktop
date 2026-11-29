@@ -13,14 +13,17 @@ engine = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(engine)
 
 
-def frozen_fixture(name, content):
-    payload = zlib.compress(content)
-    name = name.encode() + b"\0"
+def frozen_fixture(members):
+    data, toc = bytearray(), bytearray()
     entry = struct.Struct("!IIIIBc")
-    toc = entry.pack(entry.size + len(name), 0, len(payload), len(content), 1, b"b") + name
+    for name, content in members.items():
+        payload = zlib.compress(content)
+        name = name.encode() + b"\0"
+        toc += entry.pack(entry.size + len(name), len(data), len(payload), len(content), 1, b"b") + name
+        data += payload
     cookie = struct.Struct("!8sIIII64s")
-    return b"MZ" + payload + toc + cookie.pack(b"MEI\x0c\x0b\x0a\x0b\x0e",
-        len(payload) + len(toc) + cookie.size, len(payload), len(toc), 313, b"python313.dll")
+    return b"MZ" + data + toc + cookie.pack(b"MEI\x0c\x0b\x0a\x0b\x0e",
+        len(data) + len(toc) + cookie.size, len(data), len(toc), 313, b"python313.dll")
 
 
 class WindowsEngineBuildTest(unittest.TestCase):
@@ -43,7 +46,8 @@ class WindowsEngineBuildTest(unittest.TestCase):
             ("hello.dll", root.parent / "ambient" / "hello.dll", "external origin"),
             ("api-ms-win-core-fake.dll", root / "python" / "api-ms-win-core-fake.dll", "system DLL"),
             ("intruder.pyd", root / "generated" / "intruder.pyd", "unattributed checkout"),
-            (engine.rust.MEMBER, root / "generated" / "_native.pyd", "unapproved Rust binary origin"),
+            *((engine.rust.member(p), root / "generated" / "_native.pyd", "unapproved Rust binary origin")
+              for p in engine.rust.PACKAGES),
         ):
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, error):
                 engine.inspect_sources([(name, str(origin), "BINARY")], root, root / "python",
@@ -62,19 +66,20 @@ class WindowsEngineBuildTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             binary, notices, receipt = (root / n for n in (engine.ENGINE, engine.NOTICES, engine.RECEIPT))
-            content = b"MZ locked compile fixture"
-            binary.write_bytes(frozen_fixture(engine.rust.MEMBER, content))
+            members = {engine.rust.member(p): p.encode() for p in engine.rust.PACKAGES}
+            binary.write_bytes(frozen_fixture(members))
             rust_notice = b"Rust notice fixture"
             notices.write_bytes(b"Python notices\n" + rust_notice)
             inputs = {engine.rust.NOTICES: rust_notice, "Cargo.lock": b"locked inputs"}
             with patch.object(engine.rust, "git_inputs", return_value=inputs):
-                self.check_receipt(binary, notices, receipt, inputs, content)
+                self.check_receipt(binary, notices, receipt, inputs, members)
 
-    def check_receipt(self, binary, notices, receipt, inputs, content):
+    def check_receipt(self, binary, notices, receipt, inputs, members):
         expected = "a" * 40
         body = {
-            "schema": 2, "source_commit": expected, "platform": "windows-x64-win10-win11",
-            "rust_extension": engine.rust.proof(inputs, engine.rust.sha(content)),
+            "schema": 3, "source_commit": expected, "platform": "windows-x64-win10-win11",
+            "rust_extensions": {p: engine.rust.proof(inputs, engine.rust.sha(members[engine.rust.member(p)]), p)
+                                for p in engine.rust.PACKAGES},
             "python_version": engine.PYTHON_VERSION, "python_base_input_sha256": engine.BASE_FILES,
             "packaging_tools": engine.TOOL_VERSIONS, "bootloader_sha256": engine.BOOTLOADER_SHA,
             "engine_sha256": engine.file_sha(binary), "notices_sha256": engine.file_sha(notices),
@@ -91,16 +96,17 @@ class WindowsEngineBuildTest(unittest.TestCase):
             engine.verify(binary, receipt, notices, "b"*40)
         # Even a receipt with updated outer hashes must match the bytes of the
         # named module in the physical CArchive and the committed license text.
-        binary.write_bytes(frozen_fixture(engine.rust.MEMBER, b"other build"))
-        body["engine_sha256"] = engine.file_sha(binary)
-        receipt.write_text(json.dumps(body), encoding="utf-8")
-        with self.assertRaisesRegex(ValueError, "archived binary hash mismatch"):
-            engine.verify(binary, receipt, notices, expected)
-        binary.write_bytes(frozen_fixture("unattributed.pyd", content))
-        body["engine_sha256"] = engine.file_sha(binary)
-        receipt.write_text(json.dumps(body), encoding="utf-8")
-        with self.assertRaisesRegex(ValueError, "absent from CArchive"):
-            engine.verify(binary, receipt, notices, expected)
+        for member in members:
+            binary.write_bytes(frozen_fixture({**members, member: b"other build"}))
+            body["engine_sha256"] = engine.file_sha(binary)
+            receipt.write_text(json.dumps(body), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "archived binary hash mismatch"):
+                engine.verify(binary, receipt, notices, expected)
+            binary.write_bytes(frozen_fixture({k: v for k, v in members.items() if k != member}))
+            body["engine_sha256"] = engine.file_sha(binary)
+            receipt.write_text(json.dumps(body), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "absent from CArchive"):
+                engine.verify(binary, receipt, notices, expected)
         notices.write_bytes(b"modified")
         with self.assertRaisesRegex(ValueError, "hash mismatch"):
             engine.verify(binary, receipt, notices, expected)

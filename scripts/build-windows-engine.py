@@ -110,6 +110,7 @@ def inspect_sources(rows, checkout, base, venv, work, distributions):
             database[key(Path(d.locate_file(f)))].append(d)
     mapped, binary_sources = defaultdict(list), {}
     site = venv / "Lib" / "site-packages"
+    native_members = {rust.member(p): p for p in rust.PACKAGES}
     for name, raw, kind in rows:
         path = Path(raw).resolve()
         basename = name.replace("\\", "/").rsplit("/", 1)[-1].lower()
@@ -117,11 +118,13 @@ def inspect_sources(rows, checkout, base, venv, work, distributions):
         # Never copy DLLs with these names from our host, even System32.
         need(not (kind == "BINARY" and (basename.startswith("api-ms-win-") or basename == "ucrtbase.dll")),
              f"unexpected bundled Windows system DLL: {basename}")
-        if archive_name(name).lower() == rust.MEMBER:
-            need(archive_name(name) == rust.MEMBER and kind in {"BINARY", "EXTENSION"}
-                 and path == rust.package_dir(work) / "_native.pyd", "unapproved Rust binary origin")
-        elif name == "mpi_netdev_rs":
-            need(kind.startswith("PYMODULE") and path == rust.package_dir(work) / "__init__.py",
+        normalized = archive_name(name)
+        package = native_members.get(normalized.lower())
+        if package:
+            need(normalized == rust.member(package) and kind in {"BINARY", "EXTENSION"}
+                 and path == rust.package_dir(work, package) / "_native.pyd", "unapproved Rust binary origin")
+        elif name in rust.PACKAGES:
+            need(kind.startswith("PYMODULE") and path == rust.package_dir(work, name) / "__init__.py",
                  "unapproved Rust wrapper origin")
         elif path.is_relative_to(site):
             found = database[key(path)]
@@ -191,8 +194,7 @@ def build_worker(output, work, commit):
     from PyInstaller.archive.readers import CArchiveReader
 
     base = inspect_environment()
-    package = rust.package_dir(work)
-    env = dict(os.environ, MPI_ENGINE_RUST_PACKAGE=str(package.parent))
+    env = dict(os.environ, MPI_ENGINE_RUST_PACKAGE=str(work / "rust" / "python"))
     subprocess.run([sys.executable, "-m", "pip", "check"], cwd=ROOT, check=True)
     subprocess.run([sys.executable, "-m", "PyInstaller", "--noconfirm", "--workpath", str(work / "work"),
                     "--distpath", str(output), str(ROOT / "data-engine.spec")], cwd=ROOT, env=env, check=True)
@@ -207,12 +209,13 @@ def build_worker(output, work, commit):
                                      metadata.distributions())
     need(set(mapped) == set(RUNTIME), f"frozen distribution set differs: {sorted(set(mapped) ^ set(RUNTIME))}")
     archive_members = {archive_name(raw): raw for raw in physical.toc}
-    need("mpi_netdev_rs" in modules.toc and rust.MEMBER in archive_members,
-         "frozen Rust package or extension missing")
-    rust_proof = json.loads((work / "rust" / "proof.json").read_text(encoding="utf-8"))
-    module_bytes = physical.extract(archive_members[rust.MEMBER])
-    need(rust.sha(module_bytes) == rust_proof["sha256"] == file_sha(package / "_native.pyd"),
-         "frozen Rust binary differs from the locked build")
+    proofs = json.loads((work / "rust" / "proof.json").read_text(encoding="utf-8"))
+    for package in rust.PACKAGES:
+        member = rust.member(package)
+        need(package in modules.toc and member in archive_members, f"missing frozen Rust package: {package}")
+        module_bytes = physical.extract(archive_members[member])
+        need(rust.sha(module_bytes) == proofs[package]["sha256"] == file_sha(rust.package_dir(work, package) / "_native.pyd"),
+             f"frozen Rust binary differs from the locked build: {package}")
     base_runtime = {}
     for name, path in sorted(native.items()):
         data_sha = hashlib.sha256(physical.extract(archive_members[archive_name(name)])).hexdigest()
@@ -220,11 +223,12 @@ def build_worker(output, work, commit):
         base_runtime[name] = data_sha
     notices, runtime = notice_text(mapped, base)
     rust_notices = (work / "rust" / "notices.txt").read_bytes()
-    need(rust.sha(rust_notices) == rust_proof["source_sha256"][rust.NOTICES], "Rust notice hash mismatch")
+    need(all(rust.sha(rust_notices) == p["source_sha256"][rust.NOTICES] for p in proofs.values()),
+         "Rust notice hash mismatch")
     (output / NOTICES).write_bytes(notices + b"\n" + rust_notices)
     receipt = {
-        "schema": 2, "source_commit": commit, "python_version": PYTHON_VERSION,
-        "rust_extension": rust_proof,
+        "schema": 3, "source_commit": commit, "python_version": PYTHON_VERSION,
+        "rust_extensions": proofs,
         "packaging_tools": TOOL_VERSIONS, "bootloader_sha256": BOOTLOADER_SHA,
         "engine_sha256": file_sha(engine), "notices_sha256": file_sha(output / NOTICES),
         "carchive_entries": len(physical.toc), "pyz_entries": len(modules.toc),
@@ -237,7 +241,7 @@ def build_worker(output, work, commit):
 def verify(engine, receipt, notices, commit):
     need(GIT_SHA.fullmatch(commit), "full expected source commit required")
     r = json.loads(receipt.read_text(encoding="utf-8"))
-    need(isinstance(r, dict) and type(r.get("schema")) is int and r["schema"] == 2 and
+    need(isinstance(r, dict) and type(r.get("schema")) is int and r["schema"] in (2, 3) and
          r.get("source_commit") == commit and r.get("platform") == "windows-x64-win10-win11",
          "wrong engine receipt source, schema or platform")
     need(r.get("python_version") == PYTHON_VERSION and r.get("python_base_input_sha256") == BASE_FILES and
@@ -258,10 +262,22 @@ def verify(engine, receipt, notices, commit):
     need(isinstance(native, dict) and all(native.get(n) == h for n, h in library_hashes.items()) and
          all(SHA.fullmatch(v) and (k in library_hashes or re.fullmatch(r"[_a-z0-9]+\.pyd", k))
              for k, v in native.items()), "unreviewed native runtime evidence")
-    inputs = rust.git_inputs(ROOT, commit)
-    need(r.get("rust_extension") == rust.proof(inputs, rust.archive_hash(engine)),
-         "Rust extension provenance or archived binary hash mismatch")
-    need(notices.read_bytes().endswith(b"\n" + inputs[rust.NOTICES]), "missing committed Rust notices")
+    if r["schema"] == 2:
+        # An old release has a single extension. A schema downgrade must never exempt
+        # the AXML member from a commit that ships it.
+        axml_manifest = subprocess.check_output(
+            ["git", "ls-tree", commit, "--", "rust/mpi-axml-rs/Cargo.toml"], cwd=ROOT)
+        need(not axml_manifest, "legacy receipt cannot verify a two-extension source commit")
+        packages, proofs = (rust.NETDEV,), {rust.NETDEV: r.get("rust_extension")}
+    else:
+        packages, proofs = rust.PACKAGES, r.get("rust_extensions")
+        need(isinstance(proofs, dict) and set(proofs) == set(packages), "incomplete Rust extension receipt")
+    notice_bytes = notices.read_bytes()
+    for package in packages:
+        inputs = rust.git_inputs(ROOT, commit, package)
+        need(proofs[package] == rust.proof(inputs, rust.archive_hash(engine, rust.member(package)), package),
+             f"Rust extension provenance or archived binary hash mismatch: {package}")
+        need(notice_bytes.endswith(b"\n" + inputs[rust.NOTICES]), "missing committed Rust notices")
     return r
 
 
@@ -304,10 +320,10 @@ def main():
             base = Path(subprocess.check_output([str(exe), "-I", "-c", "import sys; print(sys.base_prefix)"],
                                                  text=True).strip()).resolve()
             isolated = child_env(base, os.environ, work)
-            inputs = rust.git_inputs(ROOT, commit)
-            rust_proof = rust.build(inputs, exe, work, isolated)
-            (work / "rust" / "proof.json").write_text(json.dumps(rust_proof), encoding="utf-8")
-            (work / "rust" / "notices.txt").write_bytes(inputs[rust.NOTICES])
+            inputs = {p: rust.git_inputs(ROOT, commit, p) for p in rust.PACKAGES}
+            proofs = rust.build(inputs, exe, work, isolated)
+            (work / "rust" / "proof.json").write_text(json.dumps(proofs), encoding="utf-8")
+            (work / "rust" / "notices.txt").write_bytes(inputs[rust.NETDEV][rust.NOTICES])
             subprocess.run([str(exe), "-I", str(Path(__file__).resolve()), "_worker", str(result), str(work), commit],
                            cwd=ROOT, env=isolated, check=True)
             verify(result / ENGINE, result / RECEIPT, result / NOTICES, commit)

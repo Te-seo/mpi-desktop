@@ -1,5 +1,5 @@
 MPI Windows measurement engine — Rust third-party notices
-Cargo dependencies, including build tools and conditional targets, from mpi-netdev-rs/Cargo.lock
+Cargo dependencies, including build tools and conditional targets, from mpi-netdev-rs/Cargo.lock and mpi-axml-rs/Cargo.lock
 
 autocfg-1.5.1
 https://crates.io/crates/autocfg/1.5.1

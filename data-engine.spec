@@ -13,8 +13,11 @@ block_cipher = None
 rust_package = os.environ.get('MPI_ENGINE_RUST_PACKAGE')
 if os.name == 'nt' and not rust_package:
     raise SystemExit('Build the Windows engine using scripts/build-windows-engine.py and the release virtualenv.')
-if rust_package and not (Path(rust_package) / 'mpi_netdev_rs' / '_native.pyd').is_file():
-    raise SystemExit('The Windows Rust extension is missing from the engine build directory.')
+rust_modules = ('mpi_netdev_rs', 'mpi_axml_rs')
+if rust_package:
+    for module in rust_modules:
+        if not (Path(rust_package) / module / '_native.pyd').is_file():
+            raise SystemExit(f'Missing Windows engine extension: {module}')
 
 
 a = Analysis(
@@ -32,7 +35,7 @@ a = Analysis(
         # pymobiledevice3 interpreter, launched by file path, so ship its source.
         ('mpi/ios/pmd3_icons.py', 'mpi/ios'),
     ],
-    hiddenimports=(['mpi_netdev_rs._native'] if rust_package else []) + [
+    hiddenimports=([f'{module}._native' for module in rust_modules] if rust_package else []) + [
         # mpi dispatch graph: api.py imports the rest dynamically via
         # the package, so make every module explicit for PyInstaller.
         'mpi',
@@ -66,7 +69,7 @@ a = Analysis(
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
-    excludes=([] if rust_package else ['mpi_netdev_rs']) + [
+    excludes=([] if rust_package else list(rust_modules)) + [
         # Keep the bundle small: tests + matplotlib backends we don't need.
         'matplotlib.tests',
         'pandas.tests',

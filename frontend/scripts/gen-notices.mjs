@@ -34,7 +34,7 @@ const outPath = windowsNoApk ? resolve(process.argv[4]) : process.env.MPI_NOTICE
 const nodeModules = resolve(frontendRoot, 'node_modules')
 
 const REPO_URL = 'https://github.com/Te-seo/mpi-desktop'
-const desktopVersion = JSON.parse(readFileSync(resolve(frontendRoot, 'package.json'), 'utf8')).version
+const desktopVersion = windowsNoApk && JSON.parse(readFileSync(resolve(frontendRoot, 'package.json'), 'utf8')).version
 const RULE = '='.repeat(78)
 const SUBRULE = '-'.repeat(78)
 

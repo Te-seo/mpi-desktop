@@ -1,0 +1,55 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../mpi/android/_reference",
+  "unit": "axml.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "mpi-axml-rs",
+  "exports": [
+    {
+      "name": "parse_application_label",
+      "file": "axml.py",
+      "line": 140,
+      "params": [
+        {
+          "name": "axml",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | int | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_resource_string",
+      "file": "axml.py",
+      "line": 237,
+      "params": [
+        {
+          "name": "arsc",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "res_id",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "bindings"
+}

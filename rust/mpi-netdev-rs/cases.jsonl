@@ -1,0 +1,236 @@
+{"fn": "parse_proc_net_dev", "args": ["ns:key.path"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストns:key.path"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["é"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mix"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straße  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストemoji 👍🏽 mix"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["./x/**/*.jsonab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} items:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["﻿bomemoji 👍🏽 mix"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [".leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [""], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [".leadinga:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.ts﻿bom"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ΣΊΣΥΦΟΣ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello worldsrc/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2﻿bom"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Hello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストkey_name-1"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOtab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ΣΊΣΥΦΟΣemoji 👍🏽 mix"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOİstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["﻿bom"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ab.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßeΣΊΣΥΦΟΣ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":a..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hellohello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀ctab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a..bé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["éhello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["aab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストline1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abline1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbul日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.tsHELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing.  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.ca..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abns:key.path"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ΣΊΣΥΦΟΣünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abhello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ns:key.pathabc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.tssrc/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a..b:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2ünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:chello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLO😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßea😀b😀c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbul.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödéa.b.c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbulab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["./x/**/*.jsontab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOstraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparatedhello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ab  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödéline1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.ctab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Hello World日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["  padded  abc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["﻿bomkey_name-1"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["./x/**/*.jsonsrc/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.tsa:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} itemsünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} itemskey_name-1"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing.hello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abcHELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":tab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["éünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Hello WorldHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} itemsHELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLO:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["helloHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.tsé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキスト.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.cünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOhello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödétrailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbul😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1Hello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ns:key.pathHELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ns:key.pathhello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mix./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing.İstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["./x/**/*.jsonhello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [".leadinghello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストa.b.c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing.😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} itemsHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1ab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abcns:key.path"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀c.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["abtrailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:c{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:cline1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mixa.b.c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["😀./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOa..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a..bΣΊΣΥΦΟΣ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["😀İstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßeünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀cstraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1ΣΊΣΥΦΟΣ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:c日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [".leadinghello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀cab"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödéa..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßeé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödé  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mixHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀ca"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["helloa😀b😀c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀ca..b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßehello world"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":straße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["﻿boma:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["aa"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["﻿bomİstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ns:key.pathHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparatedstraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.c:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:c.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparateda:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßeHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["{name} has {count} itemstrailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b😀cns:key.path"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ababc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLO./x/**/*.json"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["  padded  trailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mixé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparateda.b.c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOa"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello worldstraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödé{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOsrc/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödésrc/a/b.ts"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1straße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbulabc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキストa:b:c"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a.b.c﻿bom"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [".leadingabc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a:b:ctrailing."], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["éstraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["😀ünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello😀"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["emoji 👍🏽 mixhello"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello world  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["tab\tseparated  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1tab\tseparated"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ns:key.pathkey_name-1"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Hello World{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [":.leading"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ünïcödéHello World"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["src/a/b.tsİstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßestraße"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["helloİstanbul"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["HELLOΣΊΣΥΦΟΣ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語のテキスト  padded  "], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["İstanbul﻿bom"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["hello worldline1\nline2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2{name} has {count} items"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["é:"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["key_name-1ünïcödé"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["straßea"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["line1\nline2HELLO"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a..b日本語のテキスト"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["trailing.a"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["héllo wörld"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["👍🏽 thumbs"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["日本語"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["ılık ırmak"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["👨‍👩‍👧 family"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a😀b"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a²b x½ y①"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["aⅠb Ⅻ"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["a𐐀b 𝐀bc"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["कि ٣٤"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": [""], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Inter-|   Receive                                                |  Transmit\n face |bytes packets errs drop fifo frame compressed multicast|bytes packets errs drop fifo colls carrier compressed\n"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["Inter-|   Receive                                                |  Transmit\n face |bytes packets errs drop fifo frame compressed multicast|bytes packets errs drop fifo colls carrier compressed\n    lo: 9876 14 0 0 0 0 0 0 9876 14 0 0 0 0 0 0\n sim0: 4096 64 1 0 0 0 0 3 512 8 0 0 0 0 0 0\n sim1: 1024 16 0 0 0 0 0 1 256 4 0 0 0 0 0 0\n"], "ok": {"$tuple": [5120, 768]}}
+{"fn": "parse_proc_net_dev", "args": [" sim0: 17 1 2 3 4 5 6 7 31"], "ok": {"$tuple": [17, 31]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 17 1 2 3 4 5 6 7"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 41 x y z ! * - ? 82 ignored 999"], "ok": {"$tuple": [41, 82]}}
+{"fn": "parse_proc_net_dev", "args": [" sim0: 0 0 0 0 0 0 0 0 0"], "ok": {"$tuple": [0, 0]}}
+{"fn": "parse_proc_net_dev", "args": [" \tlo\t : 42 0 0 0 0 0 0 0 31"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["LO: 5 0 0 0 0 0 0 0 7\nlo0: 11 0 0 0 0 0 0 0 13"], "ok": {"$tuple": [16, 20]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: -1 0 0 0 0 0 0 0 7"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 9 0 0 0 0 0 0 0 -2"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: +15 0 0 0 0 0 0 0 +09\nsim1: -0 0 0 0 0 0 0 0 +0"], "ok": {"$tuple": [15, 9]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 7_654_321 0 0 0 0 0 0 0 +3_0"], "ok": {"$tuple": [7654321, 30]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: ٧٨٩ 0 0 0 0 0 0 0 ８_９"], "ok": {"$tuple": [789, 89]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 8__4 0 0 0 0 0 0 0 9\nsim1: 8 0 0 0 0 0 0 0 _9"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 1.25 0 0 0 0 0 0 0 3"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 1 0 0 0 0 0 0 0 bad"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 0xff 0 0 0 0 0 0 0 3\nsim1: 4 0 0 0 0 0 0 0 1e3"], "ok": {"$tuple": [null, null]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0:\t8 0 0 0 0 0 0 0 9\r\nsim1:\t2\t0\t0\t0\t0\t0\t0\t0\t5\r\n"], "ok": {"$tuple": [10, 14]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 6 0 0　0\u001f0\t0 0 0 8 sim1: 11 0 0 0 0 0 0 0 13sim2: 2 0 0 0 0 0 0 0 4"], "ok": {"$tuple": [19, 25]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 18446744073709551615 0 0 0 0 0 0 0 18446744073709551615\nsim1: 18446744073709551615 0 0 0 0 0 0 0 18446744073709551615"], "ok": {"$tuple": [{"$int": "36893488147419103230"}, {"$int": "36893488147419103230"}]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: 18446744073709551616 0 0 0 0 0 0 0 340282366920938463463374607431768211457"], "ok": {"$tuple": [{"$int": "18446744073709551616"}, {"$int": "340282366920938463463374607431768211457"}]}}
+{"fn": "parse_proc_net_dev", "args": ["diagnostic :: ignored counters\nsim0: 0 0 0 0 0 0 0 0 21\nsim1: bad 0 0 0 0 0 0 0 1000\nsim2: 1000 0 0 0 0 0 0 0 bad\nsim3: 34 0 0 0 0 0 0 0 0\nunrelated trailer\n"], "ok": {"$tuple": [34, 21]}}
+{"fn": "parse_proc_net_dev", "args": [": 2 0 0 0 0 0 0 0 3\nsim0:1: 11 0 0 0 0 0 0 0 19"], "ok": {"$tuple": [2, 3]}}
+{"fn": "parse_proc_net_dev", "args": ["sim0: ² 0 0 0 0 0 0 0 7"], "ok": {"$tuple": [null, null]}}

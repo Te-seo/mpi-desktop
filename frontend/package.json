@@ -1,7 +1,7 @@
 {
   "name": "mpi-frontend",
   "private": true,
-  "version": "2026.11.25-2",
+  "version": "2026.11.29-2",
   "description": "MPI",
   "author": "mpi",
   "license": "GPL-3.0-or-later",
@@ -63,7 +63,7 @@
     "wait-on": "^9.0.3"
   },
   "build": {
-    "buildVersion": "2026.11.25.2",
+    "buildVersion": "2026.11.29.2",
     "buildNumber": "2",
     "appId": "com.mpi.app",
     "productName": "MPI",

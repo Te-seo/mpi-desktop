@@ -34,7 +34,7 @@ const outPath = windowsNoApk ? resolve(process.argv[4]) : process.env.MPI_NOTICE
 const nodeModules = resolve(frontendRoot, 'node_modules')
 
 const REPO_URL = 'https://github.com/Te-seo/mpi-desktop'
-const CORRESPONDING_RELEASE_URL = 'https://dl.mpinspect.com/mpi-source-2026.11.25-2-68dd6f1.zip'
+const desktopVersion = windowsNoApk && JSON.parse(readFileSync(resolve(frontendRoot, 'package.json'), 'utf8')).version
 const RULE = '='.repeat(78)
 const SUBRULE = '-'.repeat(78)
 
@@ -374,11 +374,9 @@ function build() {
     `The full GPL-3.0 text is reproduced at the end of this file and in the LICENSE\n` +
     `file installed alongside this application.\n\n` +
     `WRITTEN OFFER / CORRESPONDING SOURCE (GPL-3.0 §3, §6):\n` +
-    `  The complete corresponding source code for this application is publicly\n` +
-    `  available at:\n\n      ${REPO_URL}\n\n` +
-    `  Exact corresponding source for Windows release 2026.11.25-2:\n\n      ${CORRESPONDING_RELEASE_URL}\n\n` +
-    `  Use the source link for your exact installer version. If you\n` +
-    `  cannot obtain the source there, the copyright holder will provide it on\n` +
+    (windowsNoApk ? `  The Windows installer is distributed with its matching source archive:\n\n      mpi-desktop-source-${desktopVersion}.zip\n\n` : '') +
+    `  Project source and contact: ${REPO_URL}\n\n` +
+    `  If you cannot obtain the corresponding source, the copyright holder will provide it on\n` +
     `  request via the project repository's issue tracker.\n\n` +
     `This application bundles the third-party software listed below\n` +
     (windowsNoApk || !isLegacyCompanionInventory ? `(the Electron desktop UI and the Python measurement engine). Each component\n` :
@@ -393,7 +391,7 @@ function build() {
     section(`1. DESKTOP APPLICATION (npm) — ${npmDesktop.length} packages`) +
     npmBlock(npmDesktop) +
     (windowsNoApk
-      ? section(`2. MEASUREMENT ENGINE (Python)`) +
+      ? section(`2. MEASUREMENT ENGINE (Python and Rust)`) +
         'See the bundled ENGINE-RUNTIME-NOTICES.txt for the audited physical engine payload.\n\n'
       : section(`2. MEASUREMENT ENGINE (Python) — ${python.length} packages`) +
         pythonBlock(python, python.length ? pythonLicenseTexts() : new Map())) +

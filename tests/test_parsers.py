@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+from importlib.util import find_spec
 from pathlib import Path
 
 from mpi.android.parsers import (
@@ -140,6 +141,24 @@ Inter-|   Receive                                                |  Transmit
 """
     assert parse_proc_net_dev(text) == (1600, 1200)
     assert parse_proc_net_dev("lo: 1 0 0 0 0 0 0 0 1") == (None, None)
+
+
+def test_proc_net_dev_selects_installed_implementation():
+    if find_spec("mpi_netdev_rs") is None:
+        from mpi.android.netdev import parse_proc_net_dev as expected
+    else:
+        from mpi_netdev_rs import parse_proc_net_dev as expected
+    assert parse_proc_net_dev is expected
+
+
+def test_proc_net_dev_preserves_large_counters():
+    counter = 2**64 - 1
+    text = (
+        f"wlan0: {counter} 0 0 0 0 0 0 0 1\n"
+        f"rmnet0: 3 0 0 0 0 0 0 0 {counter + 1}\n"
+        "invalid: 8 0 0 0 0 0 0 0 -1"
+    )
+    assert parse_proc_net_dev(text) == (counter + 3, counter + 2)
 
 
 def test_top_matches_pid():

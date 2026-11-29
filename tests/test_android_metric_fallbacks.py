@@ -5,6 +5,18 @@ from mpi.android import backend, parsers
 from tests.test_android_cpu_measurements import capture, proc_stat
 
 
+def test_interface_counters_reach_streaming_network_rates(capture):
+    readings, sample = capture
+    system = readings.system + "\nMemTotal: 100000 kB\n"
+    readings.system = system + "lo: 99 0 0 0 0 0 0 0 99\nwlan0: 1000 0 0 0 0 0 0 0 3000"
+    first = sample().network
+    assert (first.rx_bytes, first.tx_bytes, first.rx_kbps, first.tx_kbps) == (1000, 3000, None, None)
+
+    readings.system += "\nrmnet0: 1024 0 0 0 0 0 0 0 2048"
+    second = sample().network
+    assert (second.rx_bytes, second.tx_bytes, second.rx_kbps, second.tx_kbps) == (2024, 5048, 1, 2)
+
+
 @pytest.mark.parametrize("text, expected", [
     ("  12.5% TOTAL: 7% user + 5.5% kernel", 12.5),
     ("  0% TOTAL: 0% user + 0% kernel", 0),

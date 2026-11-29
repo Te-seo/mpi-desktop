@@ -66,6 +66,8 @@ def test_ping_roundtrip():
     ping = _by_id(responses, "1")
     assert ping["ok"] is True
     assert ping["result"]["pong"] is True
+    from mpi.android.parsers import parse_proc_net_dev
+    assert ping["result"]["android_network_parser"] == parse_proc_net_dev.__module__
 
 
 def test_unknown_command_returns_error():

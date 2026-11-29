@@ -3,14 +3,31 @@
 The Windows installer uses a Python sidecar, distinct from the Play Store app
 and from the Electron renderer. Build the sidecar on a Windows x64 runner from
 the exact clean source commit with an isolated release virtual environment.
-The current proof lane consumes Windows 10/11 x64, CPython 3.13.3, PyInstaller
-6.21.0 and its 2026.6 hook bundle. It does not sign or publish artifacts.
+The build uses Windows 10/11 x64, CPython 3.13.3, PyInstaller 6.21.0 and
+its 2026.6 hook bundle. The Android network-counter and APK-label extensions use the
+Rust 1.100.1 Windows x64 MSVC toolchain and the Visual Studio C++ build tools.
+Install the toolchain with `rustup toolchain install 1.100.1-x86_64-pc-windows-msvc`
+and run the following commands from a Git checkout with the source commit available.
 
-    python scripts/build-windows-engine.py build --python .venv/Scripts/python.exe --out-dir dist-release-2026.11.24-1
+    python scripts/build-windows-engine.py build --python .venv/Scripts/python.exe --out-dir dist-release
 
 Pass the exact output triplet to installer validation without rewriting it:
 
-    python scripts/build-windows-engine.py verify --engine dist-release-2026.11.24-1/data-engine.exe --receipt dist-release-2026.11.24-1/engine-runtime-receipt.json --notices dist-release-2026.11.24-1/ENGINE-RUNTIME-NOTICES.txt --source-commit <full-source-commit>
+    python scripts/build-windows-engine.py verify --engine dist-release/data-engine.exe --receipt dist-release/engine-runtime-receipt.json --notices dist-release/ENGINE-RUNTIME-NOTICES.txt --source-commit <full-source-commit>
+
+The builder copies the Cargo manifest, lockfile, Rust and wrapper sources from
+the exact Git commit to a new work directory. It validates the rustc and Cargo
+commit identities, fetches lockfile dependencies into a fresh registry cache,
+checks the publisher notices against those crate archives and the installed
+toolchain, and builds offline with the pinned release interpreter. PyInstaller
+collects `mpi_netdev_rs/_native.pyd`, `mpi_axml_rs/_native.pyd`, and their Python wrappers.
+
+Schema 3 receipts record per-extension proofs with the Git input hashes including the lockfile and
+Rust notices, compiler identity, target and native module hash. Verification
+reads the named binary from the EXE's CArchive, compares it with the receipt
+and checks that the aggregate notices contain the complete committed Rust
+notice text. The stable ABI shim `python3.dll` is pinned alongside
+`python313.dll`. Retain the engine, receipt, notices and source commit together.
 
 The listing is derived from both layers of the actual frozen executable, then
 matched to PyInstaller's source tables and the isolated wheel owners. It is

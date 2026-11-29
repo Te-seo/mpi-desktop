@@ -4,7 +4,7 @@ The Windows installer uses a Python sidecar, distinct from the Play Store app
 and from the Electron renderer. Build the sidecar on a Windows x64 runner from
 the exact clean source commit with an isolated release virtual environment.
 The build uses Windows 10/11 x64, CPython 3.13.3, PyInstaller 6.21.0 and
-its 2026.6 hook bundle. The Android network-counter extension uses the
+its 2026.6 hook bundle. The Android network-counter and APK-label extensions use the
 Rust 1.100.1 Windows x64 MSVC toolchain and the Visual Studio C++ build tools.
 Install the toolchain with `rustup toolchain install 1.100.1-x86_64-pc-windows-msvc`
 and run the following commands from a Git checkout with the source commit available.
@@ -20,9 +20,9 @@ the exact Git commit to a new work directory. It validates the rustc and Cargo
 commit identities, fetches lockfile dependencies into a fresh registry cache,
 checks the publisher notices against those crate archives and the installed
 toolchain, and builds offline with the pinned release interpreter. PyInstaller
-collects the resulting `mpi_netdev_rs/_native.pyd` and its Python wrapper.
+collects `mpi_netdev_rs/_native.pyd`, `mpi_axml_rs/_native.pyd`, and their Python wrappers.
 
-Schema 2 receipts record the Git input hashes including the lockfile and
+Schema 3 receipts record per-extension proofs with the Git input hashes including the lockfile and
 Rust notices, compiler identity, target and native module hash. Verification
 reads the named binary from the EXE's CArchive, compares it with the receipt
 and checks that the aggregate notices contain the complete committed Rust

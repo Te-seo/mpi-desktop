@@ -144,9 +144,10 @@ def inspect_directory(root):
 
 
 def installer_members(seven, source, expected_type):
-    listing = subprocess.check_output([seven, "l", "-slt", "-ba", str(source)], timeout=120,
+    # A signed NSIS executable can otherwise be detected as a plain PE image.
+    listing = subprocess.check_output([seven, "l", f"-t{expected_type}", "-sccUTF-8", "-slt", "-ba", str(source)], timeout=120,
                                       encoding="utf-8", errors="strict")
-    detail = subprocess.check_output([seven, "l", "-slt", str(source)], timeout=120,
+    detail = subprocess.check_output([seven, "l", f"-t{expected_type}", "-sccUTF-8", "-slt", str(source)], timeout=120,
                                      encoding="utf-8", errors="strict")
     header, sep, _ = detail.partition("----------")
     require(sep and re.search(r"(?m)^Type = " + expected_type + r"\s*$", header), f"not a complete {expected_type} archive")
@@ -172,9 +173,9 @@ def installer_members(seven, source, expected_type):
     return records
 
 
-def extract_entry(seven, source, name, size, dest):
+def extract_entry(seven, source, archive_type, name, size, dest):
     with dest.open("wb") as out, subprocess.Popen(
-        [seven, "x", "-so", "-spd", str(source), "--", name], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+        [seven, "x", f"-t{archive_type}", "-so", "-spd", str(source), "--", name], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
     ) as proc:
         limit = threading.Timer(120, lambda: proc.poll() is None and proc.kill())
         limit.daemon = True
@@ -207,7 +208,7 @@ def inspect_installer(source, notices, license_file, engine, engine_notices):
         for index, (name, normalized, size) in enumerate(installer_members(seven, archive, archive_type)):
             suffix = ".asar" if normalized.endswith(".asar") else ".bin"
             candidate = root / f"entry-{depth}-{index}{suffix}"
-            size = extract_entry(seven, archive, name, size, candidate)
+            size = extract_entry(seven, archive, archive_type, name, size, candidate)
             if normalized.split("/")[-1] == "app-64.7z" and depth == 0:
                 inspect_archive(candidate, "7z", root, depth + 1)
                 candidate.unlink()

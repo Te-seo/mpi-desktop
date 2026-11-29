@@ -1,3 +1,3 @@
 """mpi: unified mobile performance capture."""
 
-__version__ = "2026.11.29-1"
+__version__ = "2026.11.29-2"

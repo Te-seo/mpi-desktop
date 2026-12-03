@@ -73,7 +73,7 @@ export function SettingsDialog({ ownerId, status, busy, errorMessage, onExecute,
       onClick={(event) => { if (event.target === event.currentTarget) onClose() }}>
       <div ref={dialogRef} role="dialog" aria-modal="true" aria-labelledby="settings-title"
         aria-describedby="cloud-settings-help"
-        className="mpi-panel max-h-[calc(100dvh-2rem)] w-full max-w-md overflow-y-auto overscroll-contain p-5 shadow-xl sm:p-6">
+        className="max-h-[calc(100dvh-2rem)] w-full max-w-md overflow-y-auto overscroll-contain rounded-2xl border border-line bg-surface p-5 shadow-xl sm:p-6">
         <div className="mb-4 flex items-center justify-between gap-3">
           <h2 id="settings-title" className="text-xl font-semibold tracking-tight text-ink">{t.common.settings}</h2>
           <button ref={closeRef} type="button" aria-label={t.common.close} onClick={onClose}
